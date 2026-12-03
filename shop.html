@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.cdnfonts.com/css/eurostile-extended" rel="stylesheet">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .product {
+            background: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s;
+            transition: opacity 0.3s ease;
+        }
+
+        .product:hover {
+            transform: translateY(-5px);
+        }
+
+        .button-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 15px;
+        }
+
+        /* Style for WooCommerce-style buttons */
+        .btn-buy {
+            background-color: #000;
+            color: #fff;
+            border-radius: 5px;
+            font-weight: 600;
+            text-decoration: none;
+            padding: 8px;
+        }
+
+        .btn-buy:hover {
+            background-color: #333;
+            color: #fff;
+        }
+
+        .product img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            margin-bottom: 10px;
+        }
+
+        .product h3 {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+
+        .price {
+            font-size: 16px;
+            font-weight: bold;
+            color: green;
+        }
+
+        #searchInput {
+            transition: all 0.3s ease;
+            border: 1px solid #ccc;
+            padding: 5px 10px;
+            border-radius: 20px;
+            outline: none;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="container d-flex align-items-center justify-content-between">
+
+            <!-- Left -->
+            <div class="left-area d-flex align-items-center">
+
+                <!-- Hamburger -->
+                <button class="hamburger-btn" id="hamburgerBtn" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+                    <i class="bi bi-list"></i>
+                </button>
+
+                <!-- Desktop Menu -->
+                <nav class="desktop-menu d-none d-lg-flex">
+                    <a href="index.html" class="menu-link active">Home</a>
+                    <a href="#" class="menu-link">About Us</a>
+                    <a href="shop.html" class="menu-link">Our Products</a>
+                    <a href="#" class="menu-link">Locations</a>
+                </nav>
+            </div>
+
+            <!-- Logo -->
+            <div class="logo-area">
+                <a href="index.html">
+                    <img src="./images/wl-logo-1024x1006 (1) 1.png" alt="Logo">
+                </a>
+            </div>
+
+            <!-- Right -->
+            <div class="right-area d-flex align-items-center">
+
+                <!-- Search -->
+                <div class="search-wrapper">
+                    <button class="search-btn" id="searchToggle">
+                        <i class="bi bi-search"></i>
+                    </button>
+                    <input type="text" class="search-input" placeholder="Search..." id="searchInput">
+                </div>
+
+                <!-- Shop -->
+                <button class="shop-btn" onclick="window.location.href='shop.html';">
+                    SHOP
+                    <img src="./images/Bag.png" alt="">
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- MOBILE HEADER -->
+    <header class="mobile-header">
+        <div class="mobile-header-row1">
+            <!-- Hamburger -->
+            <button class="hamburger-btn" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+                <i class="bi bi-list"></i>
+            </button>
+
+            <!-- Logo -->
+            <div class="mobile-logo">
+                <img src="./images/wl-logo-1024x1006 (1) 1.png" alt="Logo">
+            </div>
+
+            <!-- Shop -->
+            <button class="shop-btn">
+                SHOP
+                <img src="./images/Bag.png" alt="">
+            </button>
+        </div>
+
+        <!-- ROW 2 : SEARCH -->
+        <div class="mobile-header-row2">
+            <div class="search-wrapper">
+                <button class="search-btn">
+                    <i class="bi bi-search"></i>
+                </button>
+                <input type="text" class="search-input" placeholder="Search...">
+            </div>
+        </div>
+    </header>
+
+    <!-- Offcanvas -->
+    <div class="offcanvas offcanvas-start" id="mobileMenu" tabindex="-1">
+
+        <!-- Header (for close button) -->
+        <div class="offcanvas-header">
+            <button type="button" class="menu-close-btn" data-bs-dismiss="offcanvas" aria-label="Close">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+
+        <div class="offcanvas-body">
+            <nav class="mobile-menu">
+                <a href="#" class="menu-link active">Home</a>
+                <a href="#" class="menu-link">About Us</a>
+                <a href="#" class="menu-link">Our Products</a>
+                <a href="#" class="menu-link">Locations</a>
+                <a href="#" class="menu-link">Dummy Menu 1</a>
+                <a href="#" class="menu-link">Dummy Menu 2</a>
+            </nav>
+        </div>
+
+    </div>
+    <h1>Our Products</h1>
+    <div id="products" class="product-grid"></div>
+
+    <div class="modal fade" id="productModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle">Product Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img id="modalImg" src="" class="img-fluid mb-3" style="max-height: 300px;">
+                    <h4 id="modalPrice" class="text-success"></h4>
+                    <p id="modalDesc" class="text-muted"></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-dark">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        fetch("https://whitelightning.ahaanmedia.com/wp-json/public/v1/products")
+            .then(res => res.json())
+            .then(apiData => {
+
+                // 🔥 NEW: extract products from new API format
+                if (!apiData.status || !Array.isArray(apiData.products)) {
+                    document.getElementById("products").innerHTML = "<p>Products not available</p>";
+                    return;
+                }
+
+                const products = apiData.products;   // same variable name as before
+                const container = document.getElementById("products");
+
+                // --- SEARCH FROM URL (unchanged) ---
+                const urlParams = new URLSearchParams(window.location.search);
+                const searchQuery = urlParams.get('query')?.toLowerCase() || "";
+
+                products.forEach(product => {
+                    const productData = encodeURIComponent(JSON.stringify(product));
+
+                    // --- search filter (unchanged) ---
+                    const isVisible = product.name.toLowerCase().includes(searchQuery);
+
+                    container.innerHTML += `
+                    <div class="product" style="display: ${isVisible ? 'block' : 'none'}">
+                        <img src="${product.image}" alt="${product.name}">
+                        <h3>${product.name}</h3>
+                        <p class="price">$${product.price}</p>
+
+                        <div class="button-group">
+                            <button class="btn btn-outline-secondary btn-sm" onclick="openDetails('${productData}')">
+                                View Details
+                            </button>
+
+                            <a href="https://yourwebsite.com/checkout/?add-to-cart=${product.id}" class="btn-buy btn-sm">
+                                Buy Now
+                            </a>
+                        </div>
+                    </div>
+                `;
+                });
+
+                // --- keep search input behavior ---
+                if (searchQuery && document.getElementById('searchInput')) {
+                    document.getElementById('searchInput').value = searchQuery;
+                    document.getElementById('searchInput').style.display = 'block';
+                }
+            })
+            .catch(err => {
+                console.error("API Error:", err);
+                document.getElementById("products").innerHTML = "<p>Failed to load products</p>";
+            });
+
+        // --- MODAL FUNCTION (100% UNCHANGED) ---
+        function openDetails(encodedData) {
+            const product = JSON.parse(decodeURIComponent(encodedData));
+
+            document.getElementById('modalTitle').innerText = product.name;
+            document.getElementById('modalImg').src = product.image;
+            document.getElementById('modalPrice').innerText = "$" + product.price;
+            document.getElementById('modalDesc').innerText =
+                product.description || "Premium quality spirit from White Lightning Distillery.";
+
+            var myModal = new bootstrap.Modal(document.getElementById('productModal'));
+            myModal.show();
+        }
+    </script>
+
+
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-block-container">
+                <div class="footer-col">
+                    <h3 class="col-heading">EMAIL US</h3>
+                    <p class="col-text email-text">rbogach@whitelightningdisti<br>llery.com</p>
+                </div>
+                <div class="footer-col border-left">
+                    <h3 class="col-heading">CONTACT US</h3>
+                    <p class="col-text">587-879-2669</p>
+                </div>
+            </div>
+
+            <div class="footer-logo">
+                <img src="./images/wl-logo-1024x1006 (1) 1.png" alt="White Lightning Distillery Logo"
+                    class="distillery-logo">
+            </div>
+
+            <div class="footer-block-container">
+                <div class="footer-col">
+                    <h3 class="col-heading">VISIT THE DISTILLERY</h3>
+                    <a href="#" class="btn1">BOOK A VISIT</a>
+                </div>
+                <div class="footer-col border-left">
+                    <h3 class="col-heading">NEWSLETTER</h3>
+                    <a href="#" class="btn1">SUBSCRIBE NOW</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <div class="footer-links-group">
+                <div class="link-column">
+                    <h3 class="link-heading">DISCOVER</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Our Products</a></li>
+                        <li><a href="#">Product Reviews</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="link-column">
+                    <h3 class="link-heading">CATEGORIES</h3>
+                    <ul>
+                        <li><a href="#">Whiskey</a></li>
+                        <li><a href="#">Vodka</a></li>
+                        <li><a href="#">Gin</a></li>
+                        <li><a href="#">Flavoured Spirits</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-links-group">
+                <div class="link-column">
+                    <h3 class="link-heading">LEGALS</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div class="link-column">
+                    <h3 class="link-heading">SOCIAL</h3>
+                    <ul>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Tik Tok</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="bottom-divider"></div>
+            <p class="copyright-text">© White Lightning Distillery 2026 - All rights reserved</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="search.js"></script>
+    <script src="canav.js"></script>
+</body>
+
+</html>

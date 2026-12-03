@@ -1,0 +1,2145 @@
+@font-face {
+    font-family: 'eurostile';
+    src: url('fonts/|eurostile.TTF') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'eurostile';
+    src: url('fonts/eurostile.TTF') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.main-header {
+    background: #202122;
+    padding: 20px 0;
+}
+
+/* Hamburger */
+.hamburger-btn {
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #CC8D26;
+    margin-right: 40px;
+}
+
+/* Menu */
+.desktop-menu {
+    gap: 51px;
+}
+
+.menu-link {
+    font-family: 'Source Sans 3', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #A5A5A5;
+    text-decoration: none;
+    position: relative;
+    padding-bottom: 4px;
+    transition: color 0.3s ease;
+}
+
+.menu-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #FFFFFF;
+    transition: width 0.3s ease;
+}
+
+.menu-link:hover,
+.menu-link.active {
+    color: #FFFFFF;
+}
+
+.menu-link:hover::after,
+.menu-link.active::after {
+    width: 100%;
+}
+
+/* Logo */
+.logo-area {
+    margin: 0 auto;
+    transform: translateX(-27px);
+    /* safe micro-adjustment */
+}
+
+.logo-area img {
+    max-height: 145px;
+    width: auto;
+}
+
+/* Right Area */
+.right-area {
+    margin-left: auto;
+    gap: 45px;
+}
+
+/* Search */
+.search-wrapper {
+    position: relative;
+    overflow: visible;
+}
+
+.search-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #CC8D26;
+    border: none;
+    color: #FFFFFF;
+    /* ✅ icon color */
+    transition: all 0.3s ease;
+}
+
+.search-btn:hover {
+    background: transparent;
+    border: 1px solid #CC8D26;
+    color: #CC8D26;
+}
+
+.search-input {
+    position: absolute;
+    right: 55px;
+    /* ✅ opens on LEFT side of button */
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: calc(100vw - 120px);
+    padding: 8px 14px;
+    border-radius: 20px;
+    /* ✅ 20px radius */
+    border: 1px solid #ccc;
+    display: none;
+}
+
+/* Shop */
+.shop-btn {
+    background: none;
+    border: none;
+    font-family: 'Maison Neue Extended', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #CC8D26;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.shop-btn img {
+    width: 30px;
+}
+
+/* =========================
+   MOBILE HEADER ONLY
+========================= */
+
+.mobile-header {
+    display: none;
+    background: #202122;
+    padding: 16px;
+}
+
+/* ROW 1 */
+.mobile-header-row1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.mobile-logo img {
+    max-height: 70px;
+}
+
+/* ROW 2 */
+.mobile-header-row2 {
+    margin-top: 12px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Search */
+.mobile-header .search-wrapper {
+    position: relative;
+}
+
+.mobile-header .search-input {
+    display: block;
+    /* width: 100%; */
+    max-width: 260px;
+    padding: 8px 14px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    margin-left: 10px;
+}
+
+
+/* Offcanvas */
+.offcanvas {
+    background: #202122;
+}
+
+.mobile-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.menu-close-btn {
+    background: none;
+    border: none;
+    font-size: 22px;
+    color: #CC8D26;
+    cursor: pointer;
+}
+
+/* ============================= */
+/* HERO VIDEO SECTION */
+/* ============================= */
+
+.hero-video-section {
+    background-color: #202122;
+    padding-top: 80px;
+    /* padding-bottom: 18px; */
+    position: relative;
+    /* z-index: 2; */
+    overflow: hidden;
+}
+
+/* Headings */
+.hero-heading {
+    font-family: 'eurostile', sans-serif;
+    font-weight: 700;
+    /* must match @font-face */
+    line-height: 1;
+    margin: 0;
+    /* letter-spacing: 0.07em; */
+    /* tweak later */
+}
+
+.hero-heading.primary {
+    color: #FFFFFF;
+    font-size: 102px;
+}
+
+.hero-heading.secondary {
+    color: #CC8D26;
+    font-size: 106px;
+    /* margin-top: 10px; */
+}
+
+/* Media Wrapper */
+.hero-media {
+    position: relative;
+    margin-top: 60px;
+    /* 🔑 overlap effect */
+    display: flex;
+    justify-content: center;
+}
+
+/* Main Image */
+.hero-image {
+    width: 100%;
+    max-width: 1286px;
+    height: auto;
+    display: block;
+
+    transform: translateY(-60px);
+    position: relative;
+    z-index: 3;
+}
+
+/* Play Button Wrapper */
+.play-wrapper {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 160px;
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 3;
+}
+
+/* Circular Text */
+.circular-text {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    animation: rotateText 12s linear infinite;
+    /* clockwise */
+}
+
+.circular-text text {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    fill: #FFFFFF;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Play Button */
+.play-button {
+    width: 60px;
+    height: 60px;
+    z-index: 2;
+}
+
+/* Rotation Animation */
+@keyframes rotateText {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.play-button-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    z-index: 5;
+    /* ensures clickability */
+}
+
+.play-button {
+    width: 60px;
+    height: 60px;
+    display: block;
+}
+
+/* SECTION */
+.purpose-section {
+    background: #ecece5;
+    margin-top: -220px;
+    /* pulls section up behind banner */
+    padding-top: 240px;
+    /* MUST be >= abs(margin-top) */
+
+    padding-bottom: 82px;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+/* TOP CONTENT */
+.purpose-heading {
+    font-family: 'eurostile', sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+    color: #342515;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.purpose-desc {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #333333;
+    max-width: 625px;
+    margin-bottom: 24px;
+}
+
+/* PILL BUTTON */
+.purpose-btn {
+    display: inline-block;
+    padding: 14px 34px;
+    border-radius: 50px;
+    background: #342515;
+    color: #ffffff;
+    font-family: 'Maison Neue Extended', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    border: 2px solid #342515;
+    transition: all 0.3s ease;
+}
+
+.purpose-btn:hover {
+    border: 2px solid #342515;
+    background: transparent;
+    color: #342515;
+}
+
+/* SCROLL IMAGE */
+.purpose-image-wrap {
+    margin-top: 92px;
+    margin-bottom: -40px;
+}
+
+.purpose-main-img {
+    width: 100%;
+    display: block;
+    transform: translateY(-60px);
+    transition: opacity 0.3s ease;
+}
+
+.purpose-main-img:hover {
+    opacity: 0.85;
+}
+
+/* DIVIDER */
+.purpose-divider {
+    height: 1px;
+    background: rgba(52, 37, 21, 0.3);
+    position: relative;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.purpose-divider::after {
+    content: '';
+    position: absolute;
+    left: -30%;
+    top: 0;
+    width: 30%;
+    height: 100%;
+    background: #342515;
+    opacity: 1;
+    animation: dividerMove 2.5s infinite linear;
+}
+
+@keyframes dividerMove {
+    0% {
+        left: -30%;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+/* CARDS */
+.purpose-cards {
+    /* gap: 24px; */
+}
+
+.purpose-card {
+    margin-top: 20px;
+    position: relative;
+    height: 520px;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    transition: transform 0.4s ease;
+}
+
+.left-card {
+    background-image: url('./images/Rectangle\ 4.png');
+}
+
+.right-card {
+    background-image: url('./images/Rectangle\ 5.png');
+}
+
+.purpose-card:hover {
+    transform: scale(1.03);
+}
+
+/* CARD CONTENT */
+.card-content {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    max-width: 360px;
+}
+
+.card-content h3 {
+    font-family: 'eurostile', sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #ffffff;
+    margin-bottom: 16px;
+    width: 457px;
+}
+
+/* UNDERLINE BUTTON */
+.card-link {
+    font-family: 'Maison Neue Extended', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.card-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0%;
+    height: 2px;
+    background: #ffffff;
+    transition: width 0.3s ease;
+}
+
+.card-link:hover::after {
+    width: 100%;
+}
+
+/* SECTION */
+.product-showcase {
+    background-color: #eae8dd;
+    background-image: url('./images/Rectangle\ 7\ \(1\).png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 88px 0;
+}
+
+/* GRID */
+.bottle-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 120px;
+    overflow-x: hidden;
+}
+
+/* BOTTLE */
+.bottle-item {
+    position: relative;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    overflow: visible;
+}
+
+.bottle-img {
+    max-width: 100%;
+    transition: transform 0.4s ease;
+    /* z-index: 2; */
+}
+
+/* Hover bottle */
+.bottle-item:hover .bottle-img {
+    transform: translateY(-20px) scale(1.05);
+}
+
+/* CIRCLE UI */
+.circle-ui {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 200px;
+    height: 200px;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.bottle-item:hover .circle-ui {
+    opacity: 1;
+    pointer-events: auto;
+    transition-delay: 0s;
+}
+
+/* DASHED RING */
+.dashed-ring {
+    position: absolute;
+    inset: 10px;
+    animation: rotateCCW 14s linear infinite;
+}
+
+.dashed-ring circle {
+    fill: none;
+    stroke: #ffffff;
+    stroke-width: 2;
+    stroke-dasharray: 4 6;
+}
+
+.solid-ring {
+    position: absolute;
+    inset: 28px;
+    border: 1px solid #ffffff;
+    border-radius: 50%;
+}
+
+/* TEXT RING */
+.text-ring {
+    position: absolute;
+    inset: 30px;
+    z-index: 4;
+    animation: rotateCW 18s linear infinite;
+}
+
+.text-ring text {
+    fill: #ffffff;
+    font-size: 16px;
+    letter-spacing: 2px;
+    font-family: 'Maison Neue Extended', sans-serif;
+}
+
+.blur-ring {
+    position: absolute;
+    inset: 30px;
+    /* 🔑 controls blur thickness */
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    z-index: 3;
+}
+
+/* PLUS */
+.plus-wrapper {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 5;
+    pointer-events: auto;
+    /* 🔑 enable interaction */
+}
+
+.plus {
+    width: 87px;
+    height: 87px;
+    border: 1px solid #cc8d26;
+    border-radius: 50%;
+    color: #cc8d26;
+    font-size: 60px;
+    /* ⬆ increase PLUS only */
+    font-weight: 600;
+    line-height: 73px;
+    text-align: center;
+    cursor: pointer;
+    background: transparent;
+}
+
+/* TOOLTIP */
+.bubble {
+    position: absolute;
+    top: -70px;
+    width: 200px;
+    background: #ffffff;
+    color: #333;
+    padding: 12px 14px;
+    border-radius: 12px;
+    font-size: 14px;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.bubble::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 8px 8px 0 8px;
+    border-style: solid;
+    border-color: #ffffff transparent transparent transparent;
+}
+
+.circle-ui:hover .bubble,
+.plus-wrapper:hover .bubble {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* ANIMATIONS */
+
+@keyframes rotateCW {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes rotateCCW {
+    from {
+        transform: rotate(360deg);
+    }
+
+    to {
+        transform: rotate(0deg);
+    }
+}
+
+.dashed-ring,
+.text-ring {
+    animation-play-state: paused;
+}
+
+.bottle-item:hover .dashed-ring,
+.bottle-item:hover .text-ring {
+    animation-play-state: running;
+}
+
+/* SECTION */
+.process-section {
+    background: #ecece5;
+    padding: 86px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* GRID */
+.process-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+}
+
+/* LEFT CONTENT */
+.process-heading {
+    font-family: 'eurostile', sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+    color: #342515;
+    margin-bottom: 20px;
+}
+
+.process-desc {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333333;
+    max-width: 416px;
+    margin-bottom: 28px;
+}
+
+/* PILL BUTTON (same style as SHOP NOW) */
+.pill-btn {
+    display: inline-block;
+    padding: 14px 34px;
+    border-radius: 40px;
+    background: #342515;
+    color: #ffffff;
+    font-family: 'Maison Neue Extended', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    border: 1px solid #342515;
+    transition: all 0.3s ease;
+}
+
+.pill-btn:hover {
+    background: transparent;
+    color: #342515;
+}
+
+/* LEFT IMAGE */
+.process-image-left {
+    margin-top: 60px;
+    position: relative;
+    z-index: 3;
+    margin-right: -390px;
+}
+
+.process-image-left img {
+    width: 100%;
+    display: block;
+}
+
+/* RIGHT IMAGE */
+.process-image-right {
+    position: relative;
+    margin-top: 75px;
+    margin-left: -127px;
+}
+
+.process-image-right img {
+    width: 100%;
+    display: block;
+}
+
+/* CIRCLE BADGE */
+.process-circle {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    width: 200px;
+    height: 200px;
+    pointer-events: none;
+    z-index: 5;
+}
+
+/* DASHED RING */
+.circle-dashed {
+    position: absolute;
+    inset: 10px;
+    animation: rotateCCW 18s linear infinite;
+}
+
+.circle-dashed circle {
+    fill: none;
+    stroke: #ffffff;
+    stroke-width: 2;
+    stroke-dasharray: 4 6;
+}
+
+/* SOLID RING */
+.circle-solid {
+    position: absolute;
+    inset: 31px;
+    border: 1px solid #ffffff;
+    border-radius: 50%;
+}
+
+/* BLUR RING */
+.circle-blur {
+    position: absolute;
+    inset: 34px;
+    border-radius: 50%;
+    backdrop-filter: blur(8px);
+    background: rgba(255, 255, 255, 0.06);
+}
+
+/* TEXT RING */
+.circle-text {
+    position: absolute;
+    inset: 30px;
+    animation: rotateCW 22s linear infinite;
+}
+
+.circle-text text {
+    fill: #CC8D26;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-family: 'Maison Neue Extended', sans-serif;
+}
+
+/* GOLD RING */
+.circle-gold {
+    position: absolute;
+    inset: 60px;
+    border: 1px solid #CC8D26;
+    border-radius: 50%;
+    z-index: 4;
+}
+
+/* WHITE CENTER */
+.circle-white {
+    position: absolute;
+    inset: 62px;
+    background: #ffffff;
+    border-radius: 50%;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circle-white img {
+    width: 58px;
+}
+
+/* ANIMATIONS */
+@keyframes rotateCW {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes rotateCCW {
+    from {
+        transform: rotate(360deg);
+    }
+
+    to {
+        transform: rotate(0deg);
+    }
+}
+
+/* SECTION */
+.pour-section {
+    background-color: #eae8dd;
+    background-image: url('./images/Rectangle\ 12.png');
+    /* optional */
+    background-size: cover;
+    background-position: center;
+    padding: 80px 20px;
+    overflow: hidden;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    /* padding: 0 24px; */
+}
+
+/* HEADING */
+.pour-heading {
+    font-family: 'eurostile', sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+    color: #342515;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* GRID */
+.pour-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* CARD */
+.pour-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.pour-card img {
+    width: 100%;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.pour-card:hover img {
+    transform: scale(1.05);
+}
+
+/* VERTICAL TEXT */
+.pour-vertical {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-family: 'eurostile', sans-serif;
+    font-size: 76px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1;
+}
+
+/* EXPLORE BUTTON */
+.explore-btn {
+    position: absolute;
+    bottom: 24px;
+    right: 24px;
+    font-family: 'Maison Neue Extended', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.explore-btn::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 1px;
+    background: #ffffff;
+    transition: width 0.3s ease;
+    margin-top: 4px;
+}
+
+.explore-btn:hover::after {
+    width: 100%;
+}
+
+/* DESCRIPTION */
+.pour-desc {
+    max-width: 860px;
+    margin: 48px auto 24px;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333333;
+    text-align: center;
+}
+
+/* PILL BUTTON */
+.pill-btn {
+    display: inline-block;
+    padding: 14px 36px;
+    border-radius: 999px;
+    background: #342515;
+    color: #ffffff;
+    font-family: 'Maison Neue Extended', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    border: 1px solid #342515;
+    transition: all 0.3s ease;
+}
+
+.pill-btn:hover {
+    background: transparent;
+    color: #342515;
+}
+
+.center-btn {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+/* SECTION */
+.reach-section {
+    background: #ecece5;
+    padding: 80px 0;
+}
+
+/* HEADER */
+.reach-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+/* LEFT TEXT */
+.reach-text h2 {
+    font-family: 'eurostile', sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+    color: #342515;
+    margin: 0 0 12px;
+}
+
+.reach-text p {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333333;
+    margin: 0;
+}
+
+/* TABS CONTAINER */
+.reach-tabs {
+    display: flex;
+    gap: 8px;
+    padding: 12px;
+    border: 1px solid #342515;
+    border-radius: 9px;
+    margin-top: 82px;
+}
+
+/* TAB BUTTON */
+.tab-btn {
+    padding: 16px 22px;
+    border-radius: 9px;
+    border: none;
+    background: transparent;
+    font-family: 'Maison Neue Extended', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #342515;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* HOVER + ACTIVE */
+.tab-btn:hover,
+.tab-btn.active {
+    background: #cc8d26;
+    color: #ffffff;
+}
+
+/* MAP WRAPPER */
+.reach-map {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.reach-map iframe {
+    width: 100%;
+    height: 450px;
+    border: 0;
+
+    /* Black & White Map */
+    filter: grayscale(100%) contrast(1.1) brightness(0.95);
+}
+
+/* MAP PANELS */
+.map-panel {
+    display: none;
+}
+
+.map-panel.active {
+    display: block;
+}
+
+/* .map-panel img {
+    width: 100%;
+    display: block;
+    filter: grayscale(100%) contrast(1.1);
+} */
+
+/* ===========================
+   MIX IT YOUR WAY SECTION
+=========================== */
+
+.mix-section {
+    background-color: #eae8dd;
+    background-image: url("./images/Rectangle\ 18\ \(3\).png");
+    /* optional */
+    background-size: cover;
+    background-position: center;
+    padding: 80px 20px;
+    overflow: hidden;
+}
+
+/* Headings */
+.mix-title {
+    font-family: 'eurostile', sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+    color: #342515;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.mix-subtitle {
+    font-family: 'Source Sans 3', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #333333;
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+/* Image Stack */
+.mix-images {
+    position: relative;
+    max-width: 1100px;
+    margin: 0 auto 90px;
+    height: 420px;
+}
+
+/* Base Image Style */
+.mix-img {
+    position: absolute;
+    transition: transform 0.4s ease, z-index 0.4s ease;
+}
+
+.mix-img img {
+    width: 300px;
+    border: 6px solid #ffffff;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    display: block;
+}
+
+/* Hover Grow */
+.mix-img:hover {
+    transform: scale(1.08);
+    z-index: 10;
+}
+
+/* Positioning */
+.img-1 {
+    left: 0;
+    bottom: -71px;
+    z-index: 1;
+}
+
+.img-2 {
+    left: 160px;
+    top: 0;
+    z-index: 2;
+}
+
+.img-3 {
+    left: 400px;
+    bottom: 20px;
+    z-index: 3;
+}
+
+.img-4 {
+    right: 160px;
+    top: 0;
+    z-index: 2;
+}
+
+.img-5 {
+    right: 0;
+    bottom: -71px;
+    z-index: 1;
+}
+
+/* CTA */
+.mix-cta {
+    text-align: center;
+}
+
+/* Pill Button */
+.pill-btn {
+    background: #342515;
+    color: #ffffff;
+    font-family: 'Maison Neue Extended', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    padding: 16px 34px;
+    border-radius: 50px;
+    border: 1px solid #342515;
+    /* keep border for smooth hover */
+    /* display: inline-flex; */
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease, border 0.3s ease;
+}
+
+/* Hover State */
+.pill-btn:hover {
+    background: transparent;
+    color: #342515;
+    border-color: #342515;
+}
+
+/* Ensure icon follows text color */
+.pill-btn i {
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.pill-btn:hover i {
+    color: #342515;
+}
+
+
+/* --- Main Footer Container --- */
+.site-footer {
+    background-color: #3d2b1f;
+    /* Dark brown color */
+    color: #ffffff;
+    padding: 60px 40px 30px;
+
+    /* Background Image & Blending */
+    /* Replace with your actual image path */
+    background-image: url('./images/Mask\ group\ \(21\).png');
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-size: 854px;
+    /* This makes the image blend with the brown color */
+    background-blend-mode: soft-light;
+}
+
+/* --- TOP SECTION --- */
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    margin-bottom: 60px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* The container for left/right blocks */
+.footer-block-container {
+    flex: 2;
+    /* Takes up twice the space of the logo area */
+    display: flex;
+    /* BORDER LOGIC: Top & Bottom visible, Sides invisible */
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    min-height: 220px;
+}
+
+/* The individual columns inside the blocks */
+.footer-col {
+    flex: 1;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    /* Pushes heading to top and content to bottom */
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+/* BORDER LOGIC: Central line visible */
+.border-left {
+    border-left: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Center Logo Area */
+.footer-logo {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 40px;
+    /* Gives the logo some breathing room from the borders */
+}
+
+.distillery-logo {
+    max-width: 200px;
+    /* Adjust this based on your logo's actual width */
+    height: auto;
+    display: block;
+    /* Optional: If your logo is white/light, this adds a subtle glow like the design */
+    filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.2));
+}
+
+.logo-placeholder {
+    /* Temporary style for placeholder */
+    font-size: 1.2rem;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Top Section Typography */
+.col-heading {
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-family: 'Maison Neue Extended', sans-serif;
+    font-weight: 700;
+}
+
+.col-text {
+    font-size: 1rem;
+    font-family: 'Source Sans 3', sans-serif;
+    font-weight: normal;
+    line-height: 1.4;
+}
+
+.email-text {
+    text-transform: lowercase;
+}
+
+/* --- Buttons --- */
+.btn1 {
+    display: inline-block;
+    background-color: #f0eadd;
+    /* Light beige */
+    color: #3d2b1f;
+    text-decoration: none;
+    padding: 20px 30px;
+    border-radius: 30px;
+    font-weight: 900;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.btn1:hover {
+    background-color: #ffffff;
+    color: #000000;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+}
+
+/* --- MIDDLE SECTION: Navigation Links --- */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 1300px;
+    width: 100%;
+    margin: 40px auto 60px;
+
+    /* 🟠 ORANGE GAP: Increase this to push the left and right groups apart. 
+       This should be wide enough to clear the logo image above it. */
+    gap: 300px;
+}
+
+.footer-links-group {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+
+    /* 🟡 YELLOW GAP: Reduce this to bring the two columns inside the group closer. */
+    gap: 3px;
+}
+
+.link-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-width: 140px;
+    /* Prevents columns from getting too squished */
+}
+
+.link-heading {
+    font-family: 'Maison Neue Extended', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    display: inline-block;
+    min-width: 163px;
+    /* Adjust this to control underline length */
+}
+
+/* --- Rest of your styles remain the same --- */
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    font-family: 'Source Sans 3', sans-serif;
+    ;
+    transition: opacity 0.3s;
+}
+
+.footer-links a:hover {
+    opacity: 0.7;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.bottom-divider {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.3);
+    margin-bottom: 30px;
+}
+
+.copyright-text {
+    color: #FFFFFF;
+    font-size: 18px;
+    font-family: 'Source Sans 3', sans-serif;
+    font-weight: 500;
+}
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+    .card-content p {
+        width: 397px;
+    }
+
+    .circle-ui {
+        top: 41%;
+        left: 41%;
+    }
+
+    .pour-vertical {
+        font-size: 60px;
+    }
+
+}
+
+@media (max-width: 1024px) {
+
+    .desktop-menu {
+        gap: 25px;
+    }
+
+    .process-image-right {
+        position: relative;
+        margin-top: 104px;
+        margin-left: -90px;
+    }
+
+    .process-image-left {
+        margin-top: 29px;
+        position: relative;
+        z-index: 3;
+        margin-right: -284px;
+    }
+
+    .pour-vertical {
+        font-size: 52px;
+    }
+
+    .mix-img img {
+        width: 253px;
+    }
+
+    .img-3 {
+        left: 318px;
+        bottom: 20px;
+        z-index: 3;
+    }
+
+    .btn1 {
+        padding: 2px 13px;
+    }
+
+    .process-heading {
+        font-family: 'eurostile', sans-serif;
+        font-size: 48px;
+        font-weight: 700;
+        color: #342515;
+        margin-bottom: 20px;
+    }
+
+    .hero-heading.primary {
+        font-size: 77px;
+    }
+
+    .hero-heading.secondary {
+        font-size: 84px;
+    }
+
+    .purpose-heading {
+        font-size: 48px;
+    }
+
+    .card-content p {
+        width: 340px;
+    }
+
+    .pour-heading {
+        font-size: 48px;
+    }
+
+    .reach-text h2 {
+        font-size: 48px;
+    }
+
+    .mix-title {
+        font-size: 48px;
+    }
+
+
+
+}
+
+@media (max-width: 991px) {
+
+    .main-header .container {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        grid-template-rows: auto auto;
+        align-items: center;
+        row-gap: 12px;
+    }
+
+    /* ROW 1 */
+    .left-area {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .logo-area {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: center;
+        margin: 0;
+    }
+
+    .logo-area img {
+        max-width: 60px;
+    }
+
+    .right-area {
+        grid-column: 3;
+        grid-row: 1;
+        display: flex;
+        align-items: center;
+        gap: 0;
+    }
+
+    /* SHOP */
+    .shop-btn {
+        margin: 0;
+        /* 🔑 remove top margin */
+    }
+
+    /* ROW 2 — SEARCH */
+    .search-wrapper {
+        grid-column: 3;
+        grid-row: 2;
+        justify-self: end;
+        margin-top: 0;
+    }
+
+    .bottle-grid {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .bottle-item {
+        width: 48%;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .process-circle {
+        top: 20px;
+        right: 20px;
+    }
+
+    .pour-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .pour-vertical {
+        font-size: 60px;
+    }
+
+    .reach-header {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .reach-tabs {
+        align-self: flex-start;
+    }
+
+    .img-2 {
+        left: 77px;
+        top: 0;
+        z-index: 2;
+    }
+
+    .img-3 {
+        left: 319px;
+        bottom: 112px;
+        z-index: 3;
+    }
+
+    .img-4 {
+        right: 77px;
+        top: 0;
+        z-index: 2;
+    }
+
+    .img-1 {
+        left: 0;
+        bottom: 50px;
+        z-index: 1;
+    }
+
+    .img-5 {
+        right: 0;
+        bottom: 50px;
+        z-index: 1;
+    }
+
+    .mix-img img {
+        width: 251px;
+    }
+
+    .mix-images {
+        height: 450px;
+    }
+
+    /* 1. Stack top elements and move Logo to top */
+    .footer-top {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .footer-logo {
+        flex: 0 0 100%;
+        /* Take full width */
+        order: -1;
+        /* Move to the very top */
+        margin-bottom: 40px;
+    }
+
+    .footer-block-container {
+        flex: 0 0 50%;
+        /* Show 2 boxes in one row */
+    }
+
+    /* 2. Fix the Link Groups for 2 per row */
+    .footer-links {
+        flex-direction: column;
+        /* Stack the groups */
+        align-items: center;
+        gap: 40px;
+        /* Reduce the large orange gap */
+    }
+
+    .footer-links-group {
+        width: 100%;
+        max-width: 600px;
+        gap: 20px;
+        /* Space between the 2 menus in the row */
+    }
+
+    .process-image-right {
+        margin-top: -645px;
+        margin-left: 0px;
+    }
+
+    .process-image-left {
+        margin-top: 237px;
+        margin-right: 113px;
+    }
+
+    .hero-heading.primary {
+        font-size: 65px;
+    }
+
+    .hero-heading.secondary {
+        font-size: 68px;
+    }
+
+    .circle-ui {
+        top: 58%;
+        left: 30%;
+    }
+
+    .bubble {
+        display: none;
+    }
+
+}
+
+@media (max-width: 890px) {
+    .img-2 {
+        left: 77px;
+        top: 0;
+        z-index: 2;
+    }
+
+    .img-3 {
+        left: 264px;
+        bottom: 112px;
+        z-index: 3;
+    }
+
+    .img-4 {
+        right: 77px;
+        top: 0;
+        z-index: 2;
+    }
+
+    .img-1 {
+        left: 0;
+        bottom: 50px;
+        z-index: 1;
+    }
+
+    .img-5 {
+        right: 0;
+        bottom: 50px;
+        z-index: 1;
+    }
+
+    .mix-img img {
+        width: 251px;
+    }
+
+    .mix-images {
+        height: 450px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    /* --- TOP SECTION ADJUSTMENTS --- */
+    .footer-top {
+        flex-wrap: wrap;
+        /* Allows items to move to new lines */
+        justify-content: center;
+        gap: 30px;
+    }
+
+    /* Move Logo to the top */
+    .footer-logo {
+        flex: 0 0 100%;
+        /* Take full width */
+        order: -1;
+        /* Move to the very top regardless of HTML position */
+        padding: 0;
+        margin-bottom: 20px;
+    }
+
+    .distillery-logo {
+        max-width: 150px;
+        /* Scale down logo for tablet */
+    }
+
+    /* Show the two rectangle blocks in one row */
+    .footer-block-container {
+        flex: 0 0 calc(50% - 15px);
+        /* Exactly half width minus gap */
+        min-height: 200px;
+    }
+
+    /* --- MIDDLE SECTION (MENUS) --- */
+    .footer-links {
+        flex-direction: column;
+        /* Stack the groups vertically */
+        gap: 40px;
+        /* Space between the two rows of menus */
+        margin: 30px auto;
+    }
+
+    .footer-links-group {
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        /* Spreads the 2 menus in the row */
+        gap: 20px;
+    }
+
+    .link-column {
+        flex: 1;
+        min-width: 0;
+        /* Allows shrinking */
+    }
+
+    /* --- BACKGROUND ADJUSTMENT --- */
+    .site-footer {
+        background-size: 800px;
+        /* Scale background image for tablet */
+        padding: 40px 20px;
+    }
+}
+
+@media (max-width: 680px) {
+    .hero-heading.secondary {
+        font-size: 65px;
+    }
+
+    .process-image-right {
+        margin-top: -585px;
+        margin-left: 0px;
+    }
+
+    .mix-img img {
+        width: 194px;
+    }
+
+    .img-3 {
+        left: 189px;
+        bottom: 177px;
+        z-index: 3;
+    }
+}
+
+@media (max-width: 575px) {
+
+    .hero-heading.primary {
+        font-size: 30px;
+    }
+
+    .hero-heading.secondary {
+        font-size: 29px;
+        margin-top: 10px;
+    }
+
+    .hero-video-section {
+        padding-bottom: 120px;
+    }
+
+    .circular-text {
+        width: 140px;
+        height: 200px;
+    }
+
+    .play-wrapper {
+        top: 10%;
+        /* optional fine-tune */
+    }
+
+    .purpose-section {
+        padding-top: 74px;
+        padding-bottom: 55px;
+    }
+
+    .purpose-heading {
+        font-size: 25px;
+    }
+
+    .purpose-desc {
+        font-size: 14px;
+    }
+
+    .purpose-btn {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    .card-content p {
+        font-size: 14px;
+        width: 200px;
+    }
+
+    .card-content h3 {
+        font-size: 25px;
+    }
+
+    .card-link {
+        font-size: 16px;
+    }
+
+    .purpose-card {
+        height: 320px;
+    }
+
+    .product-showcase {
+        padding: 14px 0;
+    }
+
+    .process-section {
+        padding: 56px 0;
+    }
+
+    .process-heading {
+        font-size: 30px;
+    }
+
+    .process-desc {
+        font-size: 14px;
+    }
+
+    .pill-btn {
+        font-size: 16px;
+        padding: 10px 15px;
+    }
+
+    .process-image-left {
+        margin-top: 200px;
+        margin-right: 8px;
+    }
+
+    .process-image-left img {
+        width: 90%;
+    }
+
+    .process-circle {
+        top: 10px;
+        right: -9px;
+        width: 171px;
+        height: 171px;
+    }
+
+    .circle-white img {
+        width: 39px;
+    }
+
+    /* When active */
+    .search-wrapper.active {
+        display: block;
+    }
+
+    .shop-btn {
+        margin: 0;
+    }
+
+    .main-header {
+        display: none;
+    }
+
+    .mobile-header {
+        display: block;
+    }
+
+    .bottle-item {
+        width: 100%;
+    }
+
+    .bottle-grid {
+        flex-direction: column;
+        /* 🔑 stack vertically */
+        align-items: center;
+        gap: 80px;
+        /* spacing between bottles */
+    }
+
+    .bottle-item {
+        width: 100%;
+        max-width: 280px;
+        /* optional: keeps bottle size clean */
+    }
+
+    /* Keep grid layout */
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* RIGHT image comes first */
+    .process-image-right {
+        grid-row: 2;
+        /* z-index: 3; */
+    }
+
+    /* LEFT image goes below */
+    .process-image-left {
+        grid-row: 3;
+    }
+
+    .process-image-right {
+        margin-top: -367px;
+        margin-left: 0px;
+    }
+
+    .pour-section {
+        padding: 20px 20px;
+
+    }
+
+    .pour-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pour-heading {
+        font-size: 21px;
+    }
+
+    .pour-vertical {
+        font-size: 32px;
+    }
+
+    .reach-section {
+        padding: 43px 0;
+    }
+
+    .reach-text h2 {
+        font-size: 26px;
+    }
+
+    .reach-text p {
+        font-size: 14px;
+    }
+
+    .reach-tabs {
+        margin-top: 14px;
+    }
+
+    .tab-btn {
+        font-size: 11px;
+        padding: 8px 14px;
+    }
+
+    .mix-section {
+        padding: 32px 20px;
+    }
+
+    .mix-title {
+        font-size: 26px;
+    }
+
+    .mix-images {
+        position: static;
+        height: auto;
+        margin-bottom: 60px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+
+    .mix-img {
+        position: relative;
+        transform: none !important;
+        left: auto !important;
+        right: auto !important;
+        top: auto !important;
+        bottom: auto !important;
+        z-index: auto;
+    }
+
+    .mix-img img {
+        width: 90%;
+        max-width: 320px;
+    }
+
+    /* Optional: reduce hover zoom on mobile */
+    .mix-img:hover {
+        transform: scale(1.04);
+    }
+
+    .mix-subtitle {
+        font-size: 14px;
+    }
+
+    .footer-top {
+        gap: 20px;
+    }
+
+    /* Stack the Email/Contact and Visit/Newsletter boxes vertically */
+    .footer-block-container {
+        flex: 0 0 100%;
+        flex-direction: column;
+        min-height: auto;
+        border-bottom: none;
+        /* Remove bottom border to avoid double lines */
+    }
+
+    .footer-col {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        padding: 20px 0;
+    }
+
+    .border-left {
+        border-left: none;
+        /* Remove center line on mobile */
+    }
+
+    /* Stack all 4 menus vertically */
+    .footer-links-group {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .link-column {
+        width: 100%;
+    }
+
+    /* Adjust background image size for small screens */
+    .site-footer {
+        background-size: 600px;
+        padding: 40px 20px;
+    }
+
+    .circle-ui {
+        top: 30%;
+        left: 50%;
+    }
+
+    .bubble {
+        display: block;
+    }
+}

@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Header</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.cdnfonts.com/css/eurostile-extended" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container d-flex align-items-center justify-content-between">
+
+            <!-- Left -->
+            <div class="left-area d-flex align-items-center">
+
+                <!-- Hamburger -->
+                <button class="hamburger-btn" id="hamburgerBtn" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+                    <i class="bi bi-list"></i>
+                </button>
+
+                <!-- Desktop Menu -->
+                <nav class="desktop-menu d-none d-lg-flex">
+                    <a href="#" class="menu-link active">Home</a>
+                    <a href="#" class="menu-link">About Us</a>
+                    <a href="shop.html" class="menu-link">Our Products</a>
+                    <a href="#" class="menu-link">Locations</a>
+                </nav>
+            </div>
+
+            <!-- Logo -->
+            <div class="logo-area">
+                <a href="index.html">
+                    <img src="./images/wl-logo-1024x1006 (1) 1.png" alt="Logo">
+                </a>
+            </div>
+
+            <!-- Right -->
+            <div class="right-area d-flex align-items-center">
+
+                <!-- Search -->
+                <div class="search-wrapper">
+                    <button class="search-btn" id="searchToggle">
+                        <i class="bi bi-search"></i>
+                    </button>
+                    <input type="text" class="search-input" placeholder="Search..." id="searchInput">
+                </div>
+
+                <!-- Shop -->
+                <button class="shop-btn" onclick="window.location.href='shop.html';">
+                    SHOP
+                    <img src="./images/Bag.png" alt="">
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- MOBILE HEADER -->
+    <header class="mobile-header">
+        <div class="mobile-header-row1">
+            <!-- Hamburger -->
+            <button class="hamburger-btn" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+                <i class="bi bi-list"></i>
+            </button>
+
+            <!-- Logo -->
+            <div class="mobile-logo">
+                <img src="./images/wl-logo-1024x1006 (1) 1.png" alt="Logo">
+            </div>
+
+            <!-- Shop -->
+            <button class="shop-btn">
+                SHOP
+                <img src="./images/Bag.png" alt="">
+            </button>
+        </div>
+
+        <!-- ROW 2 : SEARCH -->
+        <div class="mobile-header-row2">
+            <div class="search-wrapper">
+                <button class="search-btn">
+                    <i class="bi bi-search"></i>
+                </button>
+                <input type="text" class="search-input" placeholder="Search...">
+            </div>
+        </div>
+    </header>
+
+    <!-- Offcanvas -->
+    <div class="offcanvas offcanvas-start" id="mobileMenu" tabindex="-1">
+
+        <!-- Header (for close button) -->
+        <div class="offcanvas-header">
+            <button type="button" class="menu-close-btn" data-bs-dismiss="offcanvas" aria-label="Close">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+
+        <div class="offcanvas-body">
+            <nav class="mobile-menu">
+                <a href="#" class="menu-link active">Home</a>
+                <a href="#" class="menu-link">About Us</a>
+                <a href="#" class="menu-link">Our Products</a>
+                <a href="#" class="menu-link">Locations</a>
+                <a href="#" class="menu-link">Dummy Menu 1</a>
+                <a href="#" class="menu-link">Dummy Menu 2</a>
+            </nav>
+        </div>
+
+    </div>
+
+    <section class="hero-video-section">
+        <div class="container text-center">
+
+            <!-- Headings -->
+            <h1 class="hero-heading primary">Strike Hard.</h1>
+            <h2 class="hero-heading secondary">Drink Smooth.</h2>
+
+            <!-- Media Wrapper -->
+            <div class="hero-media">
+
+                <!-- Main Image (placeholder) -->
+                <img src="./images/Rectangle 25 (3).png" alt="Hero Video" class="hero-image" />
+
+                <!-- Play Button with Circular Text -->
+                <div class="play-wrapper">
+
+                    <!-- Circular rotating text -->
+                    <svg class="circular-text" viewBox="0 0 200 200">
+                        <defs>
+                            <path id="circlePath" d="M 100, 100
+                 m -75, 0
+                 a 75,75 0 1,1 150,0
+                 a 75,75 0 1,1 -150,0" />
+                        </defs>
+                        <text>
+                            <textPath href="#circlePath" textLength="471" lengthAdjust="spacing">
+                                - PLAY VIDEO - PLAY VIDEO - PLAY VIDEO -
+                            </textPath>
+                        </text>
+                    </svg>
+
+                    <!-- Play Button Image -->
+                    <button class="play-button-btn" aria-label="Play video">
+                        <img src="./images/play-button-arrowhead (4) 1.png" alt="Play" class="play-button" />
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="purpose-section">
+        <div class="container">
+
+            <!-- Top Content -->
+            <div class="row align-items-start purpose-top">
+                <div class="col-lg-7">
+                    <h2 class="purpose-heading">
+                        DISTILLED<br>WITH PURPOSE
+                    </h2>
+                </div>
+
+                <div class="col-lg-5">
+                    <p class="purpose-desc">
+                        At White Lightning Distillery, we’re a small-batch distillery in Alberta, dedicated to crafting
+                        premium vodka and gin using locally sourced ingredients. Our passion for creating handcrafted
+                        spirits drives us to deliver high-quality craft spirits that reflect the essence of our region.
+                        Whether you’re looking for a distillery near me or seeking premium small-batch spirits, we take
+                        pride in offering a unique and unforgettable experience.
+                    </p>
+
+                    <a href="shop.html" class="btn purpose-btn">SHOP NOW</a>
+                </div>
+            </div>
+
+            <!-- Scroll Image -->
+            <div class="purpose-image-wrap">
+                <img src="./images/Rectangle 3 (2).png" alt="" class="purpose-main-img">
+            </div>
+
+            <!-- Divider -->
+            <div class="purpose-divider"></div>
+
+            <!-- Bottom Cards -->
+            <div class="row purpose-cards">
+                <div class="col-lg-5">
+                    <div class="purpose-card left-card">
+                        <div class="card-content">
+                            <h3>Mango Vodka</h3>
+                            <p>
+                                What’s more fun than pure Alberta-made vodka with a tropical twist? Taste the sun when
+                                the sweetness of the mango combines with creamy vodka for an exotic whirlwind of flavour
+                                completed with our signature no-burn finish.
+                            </p>
+                            <a href="shop.html" class="card-link">
+                                SHOP NOW <span>→</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <div class="purpose-card right-card">
+                        <div class="card-content">
+                            <h3>Our Story</h3>
+                            <p>
+                                White Lightning Distillery is a craft distillery in Barrhead Alberta, specializing in
+                                small-batch spirits made from locally sourced liquor. We take pride in crafting premium
+                                vodka and gin, delivering smooth, authentic flavors.
+                            </p>
+                            <a href="shop.html" class="card-link">
+                                SHOP NOW <span>→</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="product-showcase">
+        <div class="container">
+            <div class="bottle-grid">
+
+                <!-- Bottle Item -->
+                <div class="bottle-item">
+                    <img src="./images/Group 1 (5).png" alt="Bottle" class="bottle-img">
+
+                    <!-- Circular Overlay -->
+                    <div class="circle-ui">
+
+                        <!-- Dashed ring -->
+                        <svg class="dashed-ring" viewBox="0 0 200 200">
+                            <circle cx="100" cy="100" r="90" />
+                        </svg>
+
+                        <!-- Solid white ring (NEW – required) -->
+                        <div class="solid-ring"></div>
+
+                        <!-- Text ring -->
+                        <svg class="text-ring" viewBox="0 0 200 200">
+                            <defs>
+                                <path id="circlePath" d="M 100,100
+                       m -75,0
+                       a 75,75 0 1,1 150,0
+                       a 75,75 0 1,1 -150,0" />
+                            </defs>
+                            <text>
+                                <textPath href="#circlePath" textLength="471" lengthAdjust="spacing">
+                                    VIEW PRODUCT VIEW PRODUCT VIEW PRODUCT
+                                </textPath>
+                            </text>
+                        </svg>
+
+                        <!-- Blur ONLY between text & plus -->
+                        <div class="blur-ring"></div>
+
+                        <!-- Plus + Tooltip -->
+                        <div class="plus-wrapper">
+                            <span class="plus">+</span>
+
+                            <div class="bubble">
+                                Small-batch spirit crafted with premium ingredients.
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Bottle Item1 -->
+                <div class="bottle-item">
+                    <img src="./images/Group 2 (1).png" alt="Bottle" class="bottle-img">
+
+                    <!-- Circular Overlay -->
+                    <div class="circle-ui">
+
+                        <!-- Dashed ring -->
+                        <svg class="dashed-ring" viewBox="0 0 200 200">
+                            <circle cx="100" cy="100" r="90" />
+                        </svg>
+
+                        <!-- Solid white ring (NEW – required) -->
+                        <div class="solid-ring"></div>
+
+                        <!-- Text ring -->
+                        <svg class="text-ring" viewBox="0 0 200 200">
+                            <defs>
+                                <path id="circlePath" d="M 100,100
+                       m -75,0
+                       a 75,75 0 1,1 150,0
+                       a 75,75 0 1,1 -150,0" />
+                            </defs>
+                            <text>
+                                <textPath href="#circlePath" textLength="471" lengthAdjust="spacing">
+                                    VIEW PRODUCT VIEW PRODUCT VIEW PRODUCT
+                                </textPath>
+                            </text>
+                        </svg>
+
+                        <!-- Blur ONLY between text & plus -->
+                        <div class="blur-ring"></div>
+
+                        <!-- Plus + Tooltip -->
+                        <div class="plus-wrapper">
+                            <span class="plus">+</span>
+
+                            <div class="bubble">
+                                Small-batch spirit crafted with premium ingredients.
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Bottle Item2 -->
+                <div class="bottle-item">
+                    <img src="./images/Group 3.png" alt="Bottle" class="bottle-img">
+
+                    <!-- Circular Overlay -->
+                    <div class="circle-ui">
+
+                        <!-- Dashed ring -->
+                        <svg class="dashed-ring" viewBox="0 0 200 200">
+                            <circle cx="100" cy="100" r="90" />
+                        </svg>
+
+                        <!-- Solid white ring (NEW – required) -->
+                        <div class="solid-ring"></div>
+
+                        <!-- Text ring -->
+                        <svg class="text-ring" viewBox="0 0 200 200">
+                            <defs>
+                                <path id="circlePath" d="M 100,100
+                       m -75,0
+                       a 75,75 0 1,1 150,0
+                       a 75,75 0 1,1 -150,0" />
+                            </defs>
+                            <text>
+                                <textPath href="#circlePath" textLength="471" lengthAdjust="spacing">
+                                    VIEW PRODUCT VIEW PRODUCT VIEW PRODUCT
+                                </textPath>
+                            </text>
+                        </svg>
+
+                        <!-- Blur ONLY between text & plus -->
+                        <div class="blur-ring"></div>
+
+                        <!-- Plus + Tooltip -->
+                        <div class="plus-wrapper">
+                            <span class="plus">+</span>
+
+                            <div class="bubble">
+                                Small-batch spirit crafted with premium ingredients.
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Bottle Item3 -->
+                <div class="bottle-item">
+                    <img src="./images/Group 4 (1).png" alt="Bottle" class="bottle-img">
+
+                    <!-- Circular Overlay -->
+                    <div class="circle-ui">
+
+                        <!-- Dashed ring -->
+                        <svg class="dashed-ring" viewBox="0 0 200 200">
+                            <circle cx="100" cy="100" r="90" />
+                        </svg>
+
+                        <!-- Solid white ring (NEW – required) -->
+                        <div class="solid-ring"></div>
+
+                        <!-- Text ring -->
+                        <svg class="text-ring" viewBox="0 0 200 200">
+                            <defs>
+                                <path id="circlePath" d="M 100,100
+                       m -75,0
+                       a 75,75 0 1,1 150,0
+                       a 75,75 0 1,1 -150,0" />
+                            </defs>
+                            <text>
+                                <textPath href="#circlePath" textLength="471" lengthAdjust="spacing">
+                                    VIEW PRODUCT VIEW PRODUCT VIEW PRODUCT
+                                </textPath>
+                            </text>
+                        </svg>
+
+                        <!-- Blur ONLY between text & plus -->
+                        <div class="blur-ring"></div>
+
+                        <!-- Plus + Tooltip -->
+                        <div class="plus-wrapper">
+                            <span class="plus">+</span>
+
+                            <div class="bubble">
+                                Small-batch spirit crafted with premium ingredients.
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Duplicate bottle-item 3 more times -->
+            </div>
+        </div>
+    </section>
+
+    <section class="process-section">
+        <div class="container">
+
+            <div class="process-grid">
+
+                <!-- LEFT CONTENT -->
+                <div class="process-content">
+                    <h2 class="process-heading">
+                        FROM GRAIN<br>TO GLASS
+                    </h2>
+
+                    <p class="process-desc">
+                        We oversee every step — sourcing, distillation, and finishing —
+                        ensuring each spirit delivers clean character, bold flavour,
+                        and a smooth finish.
+                    </p>
+
+                    <a href="#" class="pill-btn">VIEW OUR PROCESS</a>
+
+                    <!-- Bottom image -->
+                    <div class="process-image-left">
+                        <img src="./images/Group 12 (1).png" alt="">
+                    </div>
+                </div>
+
+                <!-- RIGHT IMAGE -->
+                <div class="process-image-right">
+                    <img src="./images/Rectangle 8.png" alt="">
+
+                    <!-- Circular Badge -->
+                    <div class="process-circle">
+
+                        <!-- Dashed ring -->
+                        <svg class="circle-dashed" viewBox="0 0 200 200">
+                            <circle cx="100" cy="100" r="90" />
+                        </svg>
+
+                        <!-- Solid white ring -->
+                        <div class="circle-solid"></div>
+
+                        <!-- Blur ring (between text & center) -->
+                        <div class="circle-blur"></div>
+
+                        <!-- Text ring -->
+                        <svg class="circle-text" viewBox="0 0 200 200">
+                            <defs>
+                                <path id="processPath" d="M 100,100
+               m -70,0
+               a 70,70 0 1,1 140,0
+               a 70,70 0 1,1 -140,0" />
+                            </defs>
+                            <text>
+                                <textPath href="#processPath" textLength="471" lengthAdjust="spacing">
+                                    - OUR PROCESS - OUR PROCESS - OUR PROCESS -
+                                </textPath>
+                            </text>
+                        </svg>
+
+                        <!-- GOLD RING -->
+                        <div class="circle-gold"></div>
+
+                        <!-- WHITE CENTER WITH ICON -->
+                        <div class="circle-white">
+                            <img src="./images/Group (1).png" alt="">
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="pour-section">
+
+        <div class="container">
+
+            <!-- Heading -->
+            <h2 class="pour-heading">FIND YOUR<br> PERFECT POUR</h2>
+
+            <!-- Cards -->
+            <div class="pour-grid">
+
+                <!-- Card 1 -->
+                <div class="pour-card">
+                    <img src="./images/Rectangle 13.png" alt="">
+                    <span class="pour-vertical">Whiskey</span>
+
+                    <a href="#" class="explore-btn">EXPLORE RANGE</a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="pour-card">
+                    <img src="./images/Rectangle 14.png" alt="">
+                    <span class="pour-vertical">Vodka</span>
+
+                    <a href="#" class="explore-btn">EXPLORE RANGE</a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="pour-card">
+                    <img src="./images/Rectangle 15 (2).png" alt="">
+                    <span class="pour-vertical">Gin</span>
+
+                    <a href="#" class="explore-btn">EXPLORE RANGE</a>
+                </div>
+
+            </div>
+
+            <!-- Description -->
+            <p class="pour-desc">
+                Discover our premium craft spirits, including Alberta-made vodka,
+                small-batch whiskey, and limited-edition gin, all crafted with locally
+                sourced ingredients. Learn more about the distillation process in this
+                comprehensive guide.
+            </p>
+
+            <!-- CTA -->
+            <a href="shop.html" class="pill-btn center-btn">VIEW ALL PRODUCTS</a>
+
+        </div>
+
+    </section>
+
+    <section class="reach-section">
+        <div class="container">
+
+            <!-- TOP ROW -->
+            <div class="reach-header">
+
+                <!-- LEFT -->
+                <div class="reach-text">
+                    <h2>LOCAL ROOTS.<br>WIDE REACH.</h2>
+                    <p>Available at select liquor stores, markets, and bars across Alberta.</p>
+                </div>
+
+                <!-- RIGHT -->
+                <div class="reach-tabs">
+                    <button class="tab-btn active" data-map="retail">Retail</button>
+                    <button class="tab-btn" data-map="market">Market</button>
+                    <button class="tab-btn" data-map="bar">Bar &amp; Restaurant</button>
+                </div>
+
+            </div>
+
+            <!-- MAP AREA -->
+            <div class="reach-map">
+
+                <div class="map-panel active" id="retail">
+                    <!-- Google map iframe / API later -->
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d74909.7354022884!2d-114.4460774473167!3d54.07499836952892!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1swhite%20lighting%20distillery!5e0!3m2!1sen!2sin!4v1768477773943!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <!-- <img src="./images/Rectangle 16.png" alt=""> -->
+                </div>
+
+                <div class="map-panel" id="market">
+                    <!-- <img src="./images/Rectangle 16.png" alt=""> -->
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d74909.7354022884!2d-114.4460774473167!3d54.07499836952892!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1swhite%20lighting%20distillery!5e0!3m2!1sen!2sin!4v1768477773943!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+                <div class="map-panel" id="bar">
+                    <!-- <img src="./images/Rectangle 16.png" alt=""> -->
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d74909.7354022884!2d-114.4460774473167!3d54.07499836952892!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1swhite%20lighting%20distillery!5e0!3m2!1sen!2sin!4v1768477773943!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="mix-section">
+        <div class="container">
+
+            <!-- Heading -->
+            <h2 class="mix-title">MIX IT <br>YOUR WAY</h2>
+            <p class="mix-subtitle">
+                Simple cocktail ideas crafted to highlight every spirit.
+            </p>
+
+            <!-- Image Stack -->
+            <div class="mix-images">
+
+                <div class="mix-img img-1">
+                    <img src="./images/Rectangle 23.png" alt="">
+                </div>
+
+                <div class="mix-img img-2">
+                    <img src="./images/Rectangle 21.png" alt="">
+                </div>
+
+                <div class="mix-img img-3">
+                    <img src="./images/Rectangle 19 (2).png" alt="">
+                </div>
+
+                <div class="mix-img img-4">
+                    <img src="./images/Rectangle 20.png" alt="">
+                </div>
+
+                <div class="mix-img img-5">
+                    <img src="./images/Rectangle 22.png" alt="">
+                </div>
+
+            </div>
+
+            <!-- Button -->
+            <div class="mix-cta">
+                <button class="pill-btn">
+                    <i class="bi bi-instagram"></i>
+                    FOLLOW US
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-block-container">
+                <div class="footer-col">
+                    <h3 class="col-heading">EMAIL US</h3>
+                    <p class="col-text email-text">rbogach@whitelightningdisti<br>llery.com</p>
+                </div>
+                <div class="footer-col border-left">
+                    <h3 class="col-heading">CONTACT US</h3>
+                    <p class="col-text">587-879-2669</p>
+                </div>
+            </div>
+
+            <div class="footer-logo">
+                <img src="./images/wl-logo-1024x1006 (1) 1.png" alt="White Lightning Distillery Logo"
+                    class="distillery-logo">
+            </div>
+
+            <div class="footer-block-container">
+                <div class="footer-col">
+                    <h3 class="col-heading">VISIT THE DISTILLERY</h3>
+                    <a href="#" class="btn1">BOOK A VISIT</a>
+                </div>
+                <div class="footer-col border-left">
+                    <h3 class="col-heading">NEWSLETTER</h3>
+                    <a href="#" class="btn1">SUBSCRIBE NOW</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <div class="footer-links-group">
+                <div class="link-column">
+                    <h3 class="link-heading">DISCOVER</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="shop.html">Our Products</a></li>
+                        <li><a href="#">Product Reviews</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="link-column">
+                    <h3 class="link-heading">CATEGORIES</h3>
+                    <ul>
+                        <li><a href="shop.html">Whiskey</a></li>
+                        <li><a href="shop.html">Vodka</a></li>
+                        <li><a href="shop.html">Gin</a></li>
+                        <li><a href="shop.html">Flavoured Spirits</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-links-group">
+                <div class="link-column">
+                    <h3 class="link-heading">LEGALS</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div class="link-column">
+                    <h3 class="link-heading">SOCIAL</h3>
+                    <ul>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Tik Tok</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="bottom-divider"></div>
+            <p class="copyright-text">© White Lightning Distillery 2026 - All rights reserved</p>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="search.js"></script>
+    <script src="canav.js"></script>
+    <script src="tab.js"></script>
+    <!-- <script src="mobile.js"></script> -->
+</body>
+
+</html>
